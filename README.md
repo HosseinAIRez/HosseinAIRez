@@ -1,54 +1,95 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi+there,+I'm+Hossein+👋;)](https://git.io/typing-svg)
 
-Enthusiastic in Artificial Intelligence 🤖 and Data Analysis 📊 fields. Here is my digital workspace where I share my learning journey (and it's all about the journey and not the destination 🍃), projects, and professional growth.
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hi+there,+I'm+Hossein+👋;Aspiring+AI+Engineer;From+ML+Models+to+Real-World+Applications)](https://git.io/typing-svg)
+
+Passionate about Artificial Intelligence 🤖, Backend Development ⚙️, and Software Engineering.
+
+This is my digital workspace, where I share my projects, experiments, learning journey, and professional growth — because it's as much about the journey as it is about the destination. 🍃
 
 ---
 
 ### 📖 About Me
-After a decade of academic and professional experience in other fields, I finally discovered my true calling: **Machine Learning and Artificial Intelligence.** 
 
-I am currently on an exciting journey to master these technologies. My daily routine involves diving deep into code, analyzing scientific papers, and exploring advanced AI architectures. I am currently pursuing specialized courses at [Sharif University of Technology/Your Institution], and I am passionate about contributing to innovative projects in a remote-first environment.
+My journey into Artificial Intelligence began after years of academic and professional experience in a different engineering discipline. With a background in Water Engineering and a master's degree in Irrigation and Drainage Engineering from the University of Tehran, I discovered my true passion for Machine Learning, Artificial Intelligence, and building intelligent software systems.
+
+What started with data analysis, mathematical concepts, and machine learning models has gradually evolved into a broader interest in software engineering and building practical, reliable AI-powered applications.
+
+I enjoy exploring the entire lifecycle of an AI application — from data processing and model development to API design, database integration, containerization, software testing, and deployment.
+
+My goal is to become an AI Engineer with strong backend development capabilities, bridging the gap between machine learning models and real-world software products.
 
 ---
 
-### 🛠 Tech Stack
+### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="45" height="45"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="45" height="45"/>
-  <img src = "https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="sklearn" width="45" height="45"/>
-  <img src = "https://github.com/devicons/devicon/blob/master/icons/jupyter/jupyter-original-wordmark.svg" alt = "jupyter" width="45" height="45"/>
-  <img src = "https://github.com/devicons/devicon/blob/master/icons/numpy/numpy-line-wordmark.svg" alt = "numpy" width="60" height="60"/>
-  <img src = "https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original-wordmark.svg" alt = "pandas" width="45" height="45"/>
-  <img src = "https://github.com/devicons/devicon/blob/master/icons/matplotlib/matplotlib-original-wordmark.svg" alt = "matplotlib" width="60" height="60"/>
-  <img src = "https://github.com/devicons/devicon/blob/master/icons/plotly/plotly-original-wordmark.svg" alt = "plotly" width="60" height="60"/>
-  <img src="https://cdn.simpleicons.org/obsidian/7C3AED" alt="Obsidian" width="45" height="45"/> </p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" alt="Keras" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy" width="60" height="60"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/plotly/plotly-original.svg" alt="Plotly" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="45" height="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="45" height="45"/>
+  <img src="https://cdn.simpleicons.org/obsidian/7C3AED" alt="Obsidian" width="45" height="45"/>
 </p>
 
-- 🐍 **Languages:** Python, SQL
-- 🧠 **ML/DL Frameworks:** PyTorch, TensorFlow, Scikit-Learn, Pandas, NumPy
-- ⚙️ **Engineering Tools:** Git, VS Code, Docker, Jupyter Notebook
-- 📊 **Visualization Tools:** matplotlib, plotly
-- ✍🏽 **Noting and Summarization:** Obsidian
+- 🐍 **Programming & Query Languages:** Python, SQL
+- 🧠 **Machine Learning & Deep Learning:** Scikit-learn, PyTorch, TensorFlow, Keras
+- 📊 **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib, Plotly
+- 🌐 **Backend & API Development:** FastAPI, Pydantic, REST APIs
+- 🗄️ **Databases & ORM:** PostgreSQL, SQLite, SQLAlchemy 2.0, Alembic
+- 🐳 **Containerization & Development Environments:** Docker, Docker Compose, Linux, WSL
+- ⚙️ **Development Tools & Version Control:** Git, GitHub, VS Code, Jupyter Notebook
+- 🧪 **Currently Learning:** Software Testing with pytest
+- 📝 **Knowledge Management:** Obsidian
 
 ---
 
-### 🚀 What I'm working on right now
-- **Deep Diving:** Exploring advanced concepts in Deep Learning, NLP, and Generative Models.
-- **Skill Building:** Continuously refining my programming workflows and software engineering best practices.
-- **Goal:** Aspiring to become a well-rounded ML & AI Engineer who genuinely wants to speeding up things and making them smarter! (because some time the old fashion ways works better so no need for revolution 😉)
+### 🔨 Selected Projects
+
+- **Persian Sentiment Analysis API:** Developed a machine learning-powered REST API for Persian customer reviews, featuring individual and batch predictions, a web interface, model lifecycle management, and health monitoring. Containerized the application using Docker and multi-stage builds.
+
+- **Divar Real Estate Data Analysis:** Explored and processed a dataset of approximately one million Iranian real estate advertisements using PostgreSQL, applying SQL-based data cleaning, filtering, aggregation, and analytical queries.
+
+---
+
+### 🚀 What I'm Working on Right Now
+
+- **Software Testing:** Learning pytest to build reliable, maintainable, and well-tested Python applications.
+- **AI Engineering:** Bridging the gap between trained machine learning models and practical software applications.
+- **Backend Development:** Strengthening my understanding of API design, relational databases, and software engineering practices.
+- **Future Learning:** Retrieval-Augmented Generation (RAG), LLM-powered applications, AI evaluation, and CI/CD workflows.
+- **Portfolio Development:** Building end-to-end projects that demonstrate practical engineering skills rather than isolated theoretical knowledge.
+
+My long-term goal is to become a well-rounded AI Engineer who builds intelligent, reliable, and genuinely useful systems.
+
+I believe technology should make things faster, smarter, or simpler — but sometimes the old-fashioned way works perfectly well. Not everything needs a revolution. 😉
 
 ---
 
 ### 📬 Let's Connect
-✉️ **Email:** [hoseinrezazadeh51@gmail.com](mailto:hoseinrezazadeh51@gmail.com)
+
+I'm open to internship opportunities, collaborative projects, and meaningful conversations about AI and software engineering.
+
+- ✉️ **Primary Email:** [hoseinrezazadeh61@gmail.com](mailto:hoseinrezazadeh61@gmail.com)
+- 📧 **Secondary Email:** [hoseinrezazadeh51@gmail.com](mailto:hoseinrezazadeh51@gmail.com)
 
 ---
+
 ### 💡 My Philosophy
-> *Learning slowly, growing steady, and refusing to become another brick in the wall.* (pink floyd)
+
+> *Learning slowly, growing steadily, and refusing to become another brick in the wall.* — Inspired by Pink Floyd
 
 <p align="center">
   <picture>
@@ -61,7 +102,7 @@ I am currently on an exciting journey to master these technologies. My daily rou
       srcset="https://raw.githubusercontent.com/HosseinAIRez/HosseinAIRez/output/github-snake.svg"
     />
     <img
-      alt="github contribution snake"
+      alt="GitHub contribution snake"
       src="https://raw.githubusercontent.com/HosseinAIRez/HosseinAIRez/output/github-snake.svg"
     />
   </picture>
